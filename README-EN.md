@@ -2,7 +2,6 @@
 
 <div align="center">
 
-<img src="Plain Craft Launcher 2/Images/icon.png" alt="Logo" width="96" height="96">
 
 # pcl-Blend
 
