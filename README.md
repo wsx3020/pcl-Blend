@@ -2,15 +2,11 @@
 
 <div align="center">
 
-![Logo](/D:\WORK\PCL-CE-Unified/Plain Craft Launcher 2/Images/icon.png)
+
 
 # pcl-Blend
 
 基于 PCL 与 PCL CE 二次开发的 Minecraft 启动器
-
-[](https://github.com/wsx3020/pcl-Blend/releases)[](https://github.com/wsx3020/pcl-Blend/issues)[](LICENSE)[](https://get.dot.net/10)
-
-[下载最新版本](https://github.com/wsx3020/pcl-Blend/releases/latest) ·[提交问题](https://github.com/wsx3020/pcl-Blend/issues/new/choose) ·[更新日志](https://github.com/wsx3020/pcl-Blend/releases)
 
 </div>
 
