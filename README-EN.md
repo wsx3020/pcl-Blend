@@ -85,14 +85,14 @@ The output goes to `./publish`, with `Plain Craft Launcher 2.exe` as the entry p
 
 ## Repository layout
 
-| Path                                | Description                                                     |
-| ----------------------------------- | --------------------------------------------------------------- |
-| `Plain Craft Launcher 2/`           | Main WPF application (.NET 10)                                  |
-| `PCL.Core/`                         | Core library (config, networking, lifecycle, UI infrastructure) |
-| `PCL.Core.SourceGenerators/`        | Source generators for config models                             |
-| `PCL.Core.Test/`                    | Unit tests                                                      |
-| `docs/`                             | Development and refactoring notes                               |
-| `Plain Craft Launcher 2/Resources/` | Home page web assets, lab, icons, third-party resources         |
+| Path | Description |
+|---|---|
+| `Plain Craft Launcher 2/` | Main WPF application (.NET 10) |
+| `PCL.Core/` | Core library (config, networking, lifecycle, UI infrastructure) |
+| `PCL.Core.SourceGenerators/` | Source generators for config models |
+| `PCL.Core.Test/` | Unit tests |
+| `docs/` | Development and refactoring notes |
+| `Plain Craft Launcher 2/Resources/` | Home page web assets, lab, icons, third-party resources |
 
 ## License
 
