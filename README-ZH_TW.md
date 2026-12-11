@@ -2,6 +2,7 @@
 
 <div align="center">
 
+<img src="Plain Craft Launcher 2/Images/icon.png" alt="Logo" width="96" height="96">
 
 # pcl-Blend
 
@@ -84,14 +85,14 @@ dotnet publish "Plain Craft Launcher 2/Plain Craft Launcher 2.csproj" `
 
 ## 目錄結構
 
-| 路徑 | 說明 |
-|---|---|
-| `Plain Craft Launcher 2/` | 主程式（WPF，.NET 10） |
-| `PCL.Core/` | 核心程式庫（設定、網路、生命週期、UI 基礎設施等） |
-| `PCL.Core.SourceGenerators/` | 設定項的來源產生器 |
-| `PCL.Core.Test/` | 單元測試 |
-| `docs/` | 開發與改造紀錄文件 |
-| `Plain Craft Launcher 2/Resources/` | 首頁 Web、實驗箱、圖示、第三方資源 |
+| 路徑                                  | 說明                         |
+| ----------------------------------- | -------------------------- |
+| `Plain Craft Launcher 2/`           | 主程式（WPF，.NET 10）           |
+| `PCL.Core/`                         | 核心程式庫（設定、網路、生命週期、UI 基礎設施等） |
+| `PCL.Core.SourceGenerators/`        | 設定項的來源產生器                  |
+| `PCL.Core.Test/`                    | 單元測試                       |
+| `docs/`                             | 開發與改造紀錄文件                  |
+| `Plain Craft Launcher 2/Resources/` | 首頁 Web、實驗箱、圖示、第三方資源        |
 
 ## 授權條款
 
